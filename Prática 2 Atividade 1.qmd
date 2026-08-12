@@ -1,0 +1,141 @@
+---
+title: "**PRÁTICA ESTATÍSTICA 2**"
+subtitle: "**ATIVIDADE AVALIATIVA 1**"
+author: "Igor Fernandes (<igorfn@id.uff.br>) <br> Marccello Ghellere (<seuemail@id.uff.br>)"
+format:
+  revealjs:
+    css: custom.css
+    slide-number: true
+    incremental: false
+    auto-stretch: false
+    margin: 0.1
+---
+
+## **INTRODUÇÃO** {style="text-align:center"}
+
+::: box-blue
+A Covid-19 foi um desafio global para todos os centros médicos no mundo, com problemas como superlotação e esgotamento dos recursos.
+:::
+
+::: box-green
+Além disso, estudos mostraram que pacientes transplantados possuíam maior risco para deterioração do seu estado de saúde por conta do uso de imunossupressores.
+:::
+
+::: box-purple
+Dessa forma, os escores de alerta precoce foram utilizados nesta pesquisa para avaliar o risco de piora clínica por meio de parâmetros fisiológicos.
+:::
+
+::: box-orange
+Neste estudo foram utilizados os escores de alerta precoce MEWS, NEWS-2, NEWS-age e q-SOFA. Que são sistemas de pontuação clínica utilizados para detectar precocemente a deterioração clínica dos pacientes.
+:::
+
+# **METODOLOGIA ESTATÍSTICA** {style="text-align:center"}
+
+## **O ESTUDO**
+
+::: box-blue
+Foi realizado um estudo de coorte retrospectiva no serviço de emergência do hospital universitário da Universidade Federal de São Paulo, entre abril e agosto de 2020.
+:::
+
+::: box-green
+Foram incluídos 70 pacientes com idade maior ou igual a 18 anos e com diagnóstico de Covid-19 confirmado por meio de exame laboratorial.
+:::
+
+::: box-purple
+Dessa forma, foram coletadas diversas variáveis demográficas, clínicas e desfechos ao final da internação.
+:::
+
+------------------------------------------------------------------------
+
+## **A CLASSIFICAÇÃO DE RISCO** {style="text-align:center"}
+
+O protocolo da classificação de risco é constituído por cinco categorias:
+
+:::{style="background-color: #C62828; color: white; padding: 20px; border-radius: 10px;"}
+**ATENDIMENTO IMEDIATO**
+:::
+
+::: {style="background-color: #F57C00; color: white; padding: 20px; border-radius: 10px;"}
+**Até 10 minutos**
+:::
+
+::: {style="background-color: #FBC02D; color: white; padding: 20px; border-radius: 10px;"}
+**Até 60 minutos**
+:::
+
+::: {style="background-color: #388E3C; color: white; padding: 20px; border-radius: 10px;"}
+**Até 120 minutos**
+:::
+
+::: {style="background-color: #1976D2; color: white; padding: 20px; border-radius: 10px;"}
+**Até 240 minutos**
+:::
+
+---
+
+## **A DETERIORAÇÃO** {style="text-align:center"}
+
+\n
+
+:::{style="background-color: #C62828; color: white; padding: 20px; border-radius: 10px;"}
+A deterioração do estado de saúde dos pacientes foi analisada sendo uma varíavel categória (sim ou não).
+:::
+
+\n
+
+::: {style="background-color: white; color: black; padding: 20px; border-radius: 10px;"}
+Sendo confirmada a deterioração a insuficiência respiratória aguda, parada cardiorrespiratória e estado de choque do paciente.
+:::
+
+\n
+
+::: {style="background-color: #388E3C; color: white; padding: 20px; border-radius: 10px;"}
+Ainda foi considerado como marcadores de gravidade, a necessidade de intubação, ventilação, necessidade de posicionamento em prona, tempo de internação hospitalar e em unidade de tratamento intensivo (UTI) e os desfechos como óbito e alta.
+:::
+
+## **OS ESCORES** {style="text-align:center"}
+
+::: box-green
+O MEWS inclui FC, FR, temperatura e pressão arterial sistólica, com a pontuação variando de 0 a 14 sendo (0,4) risco baixo e [4,14) risco alto.
+:::
+
+::: box-green
+O NEWS-2 inclui tudo do MEWS além de saturação e a necessidade de suporte de oxigênio adicional, com a pontuação variando de 0 a 23 sendo (0,5) risco baixo e [5,23) risco alto.
+:::
+
+::: box-green
+O NEWS-age inclui tudo do NEWS-2 e adiciona 3 pontos para pacientes com 64 anos ou mais.
+:::
+
+::: box-green
+O q-SOFA é composto por FR, nível de consciência e pressão arterial sistólica, sendo risco baixo para valores menores que 2 e risco alto para valores maiores que 2.
+:::
+
+## **OS TESTES** {style="text-align:center"}
+
+::: box-orange
+A associação entre as categorias de risco com os escores MEWS, NEWS-2, NEWS-age e qSOFA foi verificada utilizando o **teste exato de Fisher**.
+:::
+
+::: box-purple
+A associação da ocorrência de deterioração clínica com as variáveis categóricas foi verificada utilizando o **teste de qui-quadrado**.
+:::
+
+
+## RESULTADOS {style="text-align:center"}
+
+### TESTE DE QUI-QUADRADO
+
+![](Tabela 1.png){fig-align="center" width=100%}
+
+---
+
+### TESTE EXATO DE FISHER {style="text-align:center"}
+
+![](Tabela 2.png){fig-align="center" width=100%}
+
+## CONCLUSÃO {style="text-align:center"}
+
+Portanto, podemos concluir que as duas tabelas nos trazem a conclusão de que há forte relação de dependência entre os escores e a classificação de risco e entre a deterioração do paciente e as variáveis de saúde. Dessa forma, pode-se concluir que os testes utilizados nas duas tabelas foram eficazes para relacionar essas variáveis entre si.
+
+# FIM {style="text-align:center"}
